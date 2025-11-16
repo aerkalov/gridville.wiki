@@ -4,6 +4,8 @@ The initial concept for this game was to create a simulator focusing on one of t
 
 My early thoughts leaned towards scenarios like Diego Garcia, where you might have limited connectivity to the island and a local population exploited for labor on the base. Or a base in Korea, known for organized sex exploitation in its vicinity; or one in Japan, where local populations protest violence associated with the base. The core idea was to build a military base and observe its impact on the surrounding community.
 
+# More like SimCity?
+
 However, after reading "Building SimCity," I realized that a more compelling game would focus on the city itself, rather than solely on the military base. The vision shifted to building a city where players don't have absolute control over all aspects. Global conflicts could affect local industries and pricing. There might be a dynamic migrant population. A nearby military base could generate violence, diverting focus from traditional industry to areas like entertainment or even illicit activities such as heroin production.
 
 This realization led me to focus on creating a more realistic city-building experience. During the initial development, I was living on a small Croatian island. I observed a lack of strict waste disposal regulations, leading to trash being found almost anywhere. Similarly, construction often proceeded without proper permits, with houses appearing spontaneously and later being legalized for a fee. This inspired the idea of a city builder set on a small island, where obtaining building materials is a time-consuming process, a single bridge can easily become a traffic bottleneck, and the population swells fivefold during the summer holiday season.
