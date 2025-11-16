@@ -4,4 +4,6 @@ This section will serve as a central repository for comprehensive information re
 
 ## Game
 
+* [Initial Game Concept](https://github.com/aerkalov/gridville/wiki/Initial-Game-Concept)
+
 
